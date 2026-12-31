@@ -1,0 +1,103 @@
+{
+  "definition": "probe-level H1; see module docstring",
+  "n_unique_items": 1932,
+  "mentions_only (model answered yes)": {
+    "n": 635,
+    "n_grounded": 579,
+    "n_hallucinated_candidates": 56,
+    "AUROC_conf": {
+      "est": 0.9202905255366395,
+      "lo": 0.8927214938038579,
+      "hi": 0.943143394510582
+    },
+    "AUROC_pmi": {
+      "est": 0.9407537626449544,
+      "lo": 0.917003629723463,
+      "hi": 0.9584793148968541
+    },
+    "AUROC_neg_prior": {
+      "est": 0.7851591413767579,
+      "lo": 0.7043534034487386,
+      "hi": 0.8523314130290959
+    },
+    "AUROC_pmi_minus_conf": {
+      "est": 0.02046323710831488,
+      "lo": 0.0058708764641915165,
+      "hi": 0.03504077171323276
+    },
+    "AUROC_pmi_within_category": {
+      "est": 0.8821104699093157,
+      "lo": 0.8188706399887761,
+      "hi": 0.9298823739984234
+    },
+    "AUROC_conf_within_category": {
+      "est": 0.8821104699093157,
+      "lo": 0.8188706399887761,
+      "hi": 0.9298823739984234
+    },
+    "falsification_rules_survived": {
+      "F1_pmi_AUROC_lower_bound_above_0.5": true,
+      "F2_within_category_lower_bound_above_0.5": true,
+      "F3_pmi_beats_confidence_by_0.02": true
+    }
+  },
+  "all_items": {
+    "n": 1932,
+    "n_grounded": 629,
+    "n_hallucinated_candidates": 1303,
+    "AUROC_conf": {
+      "est": 0.9836631132509422,
+      "lo": 0.9787072151309529,
+      "hi": 0.9876885916847207
+    },
+    "AUROC_pmi": {
+      "est": 0.985684863229895,
+      "lo": 0.9811404693290765,
+      "hi": 0.9893159843819923
+    },
+    "AUROC_neg_prior": {
+      "est": 0.5383260105394546,
+      "lo": 0.5176127752295612,
+      "hi": 0.5612015426396595
+    },
+    "AUROC_pmi_minus_conf": {
+      "est": 0.0020217499789527693,
+      "lo": 0.0008019389175481118,
+      "hi": 0.003445364653951113
+    },
+    "AUROC_pmi_within_category": {
+      "est": 0.9821630575307045,
+      "lo": 0.973388822719627,
+      "hi": 0.9881909450148385
+    },
+    "AUROC_conf_within_category": {
+      "est": 0.9821630575307045,
+      "lo": 0.973388822719627,
+      "hi": 0.9881909450148385
+    },
+    "falsification_rules_survived": {
+      "F1_pmi_AUROC_lower_bound_above_0.5": true,
+      "F2_within_category_lower_bound_above_0.5": true,
+      "F3_pmi_beats_confidence_by_0.02": false
+    }
+  },
+  "caveat": "single model, dev split, COCO annotation gaps; hallucination labels are candidates until audited",
+  "audit_applied": [
+    "audit/audit_template.csv",
+    "audit_strat/audit_template.csv",
+    "audit_rest/audit_template.csv"
+  ],
+  "audit_summary": {
+    "n_rows": 85,
+    "n_judged": 85,
+    "n_blank": 0,
+    "hallucination": 56,
+    "present_unannotated": 29,
+    "ambiguous": 0,
+    "share_present_unannotated_among_judged": 0.3411764705882353,
+    "n_files": 3,
+    "n_items_judged_differently_in_two_files": 0,
+    "conflicts": [],
+    "items_dropped_as_ambiguous": 0
+  }
+}

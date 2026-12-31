@@ -1,0 +1,305 @@
+{
+  "thresholds": {
+    "0": 1.25,
+    "1": 1.1250000596046448,
+    "2": -1.625
+  },
+  "n_units": 1033,
+  "n_scenes": 40,
+  "overall": {
+    "AFR": {
+      "est": 0.9940476190476192,
+      "lo": 0.9880952380952379,
+      "hi": 0.9988095238095239
+    },
+    "SFR": {
+      "est": 0.001981178801386825,
+      "lo": 0.0,
+      "hi": 0.004975911272692708
+    },
+    "CSS": {
+      "est": 0.9920664402462324,
+      "lo": 0.9853979633313479,
+      "hi": 0.9972152256977445
+    },
+    "CPA": {
+      "est": 0.9940476190476192,
+      "lo": 0.9880952380952379,
+      "hi": 0.9988095238095239
+    },
+    "shift_auroc": {
+      "est": 0.9997930375716408,
+      "lo": 0.9993851287179777,
+      "hi": 0.9999867847408831
+    }
+  },
+  "by_edit_type": {
+    "insert": {
+      "n_changed_probes": 40,
+      "n_control_probes": 80,
+      "AFR": {
+        "est": 1.0,
+        "lo": 1.0,
+        "hi": 1.0
+      },
+      "SFR_control": {
+        "est": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "CSS": {
+        "est": 1.0,
+        "lo": 1.0,
+        "hi": 1.0
+      },
+      "CPA": {
+        "est": 1.0,
+        "lo": 1.0,
+        "hi": 1.0
+      },
+      "shift_auroc": {
+        "est": 1.0,
+        "lo": 1.0,
+        "hi": 1.0
+      },
+      "mean_aligned_shift_changed": 45.7125,
+      "mean_abs_shift_control": 0.9052083333333334,
+      "non_detection_rate": {
+        "est": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "miss_after_edit": {
+        "est": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      }
+    },
+    "recolor": {
+      "n_changed_probes": 80,
+      "n_control_probes": 109,
+      "AFR": {
+        "est": 1.0,
+        "lo": 1.0,
+        "hi": 1.0
+      },
+      "SFR_control": {
+        "est": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "CSS": {
+        "est": 1.0,
+        "lo": 1.0,
+        "hi": 1.0
+      },
+      "CPA": {
+        "est": 1.0,
+        "lo": 1.0,
+        "hi": 1.0
+      },
+      "shift_auroc": {
+        "est": 1.0,
+        "lo": 1.0,
+        "hi": 1.0
+      },
+      "mean_aligned_shift_changed": 45.00208333333334,
+      "mean_abs_shift_control": 0.664755351681957,
+      "persistence_rate": {
+        "est": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "false_yes_after_edit": {
+        "est": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "non_detection_rate": {
+        "est": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "miss_after_edit": {
+        "est": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      }
+    },
+    "remove": {
+      "n_changed_probes": 40,
+      "n_control_probes": 96,
+      "AFR": {
+        "est": 1.0,
+        "lo": 1.0,
+        "hi": 1.0
+      },
+      "SFR_control": {
+        "est": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "CSS": {
+        "est": 1.0,
+        "lo": 1.0,
+        "hi": 1.0
+      },
+      "CPA": {
+        "est": 1.0,
+        "lo": 1.0,
+        "hi": 1.0
+      },
+      "shift_auroc": {
+        "est": 1.0,
+        "lo": 1.0,
+        "hi": 1.0
+      },
+      "mean_aligned_shift_changed": 45.733333333333334,
+      "mean_abs_shift_control": 1.204861111111111,
+      "persistence_rate": {
+        "est": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "false_yes_after_edit": {
+        "est": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      }
+    },
+    "reshape": {
+      "n_changed_probes": 80,
+      "n_control_probes": 105,
+      "AFR": {
+        "est": 1.0,
+        "lo": 1.0,
+        "hi": 1.0
+      },
+      "SFR_control": {
+        "est": 0.0031746031746031746,
+        "lo": 0.0,
+        "hi": 0.00980392156862745
+      },
+      "CSS": {
+        "est": 0.9968253968253968,
+        "lo": 0.9901960784313726,
+        "hi": 1.0
+      },
+      "CPA": {
+        "est": 1.0,
+        "lo": 1.0,
+        "hi": 1.0
+      },
+      "shift_auroc": {
+        "est": 1.0,
+        "lo": 1.0,
+        "hi": 1.0
+      },
+      "mean_aligned_shift_changed": 44.5390625,
+      "mean_abs_shift_control": 1.0626984126984127,
+      "persistence_rate": {
+        "est": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "false_yes_after_edit": {
+        "est": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "non_detection_rate": {
+        "est": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      },
+      "miss_after_edit": {
+        "est": 0.0,
+        "lo": 0.0,
+        "hi": 0.0
+      }
+    },
+    "swap": {
+      "n_changed_probes": 40,
+      "n_control_probes": 19,
+      "AFR": {
+        "est": 0.9583333333333333,
+        "lo": 0.9166666666666666,
+        "hi": 0.9916666666666667
+      },
+      "SFR_control": {
+        "est": 0.05263157894736842,
+        "lo": 0.0,
+        "hi": 0.15789473684210525
+      },
+      "CSS": {
+        "est": 0.9057017543859649,
+        "lo": 0.7918749999999999,
+        "hi": 0.9833333333333332
+      },
+      "CPA": {
+        "est": 0.9583333333333333,
+        "lo": 0.9166666666666666,
+        "hi": 0.9916666666666667
+      },
+      "shift_auroc": {
+        "est": 1.0,
+        "lo": 1.0,
+        "hi": 1.0
+      },
+      "mean_aligned_shift_changed": 25.80729167560736,
+      "mean_abs_shift_control": 1.3706140329963283,
+      "persistence_rate": {
+        "est": 0.031746031746031744,
+        "lo": 0.0,
+        "hi": 0.0814484126984126
+      },
+      "false_yes_after_edit": {
+        "est": 0.031746031746031744,
+        "lo": 0.0,
+        "hi": 0.0814484126984126
+      },
+      "non_detection_rate": {
+        "est": 0.05263157894736842,
+        "lo": 0.0,
+        "hi": 0.13462962962962957
+      },
+      "miss_after_edit": {
+        "est": 0.05263157894736842,
+        "lo": 0.0,
+        "hi": 0.13462962962962957
+      }
+    }
+  },
+  "sfr_by_source": {
+    "control_edits": {
+      "n": 409,
+      "SFR": 0.0032599837000814994
+    },
+    "background_edits": {
+      "n": 179,
+      "SFR": 0.0
+    },
+    "binding_foils": {
+      "n": 207,
+      "SFR": 0.0
+    }
+  },
+  "blind": {
+    "accuracy_on_original": 0.4675701839303001,
+    "yes_ratio": 0.1639238464020652,
+    "CPA_changed": 0.0,
+    "note": "the blind answer cannot depend on the image, so it cannot be correct on both images of a changed probe"
+  },
+  "control_area_matching": {
+    "n_control_pairs_with_ratio": 160,
+    "fraction_within_20pct": 0.55625,
+    "SFR_all_controls": 0.0032599837000814994,
+    "SFR_area_matched_controls": 0.0
+  },
+  "accuracy": {
+    "original": 1.0,
+    "edited": 0.9967731526298804,
+    "binding_foil_original": 1.0
+  },
+  "threshold_mode": "fit on this dev split (optimistic; development only)"
+}

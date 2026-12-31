@@ -1,0 +1,14 @@
+# Second model family (instruction-tuned chat VLM). Backend written but NOT yet run on a GPU: run scripts/smoke_model.py first.
+# Existence/licence (Apache-2.0) taken from secondary pages (a Voxel51 zoo page and a third-party model card) - confirm on the
+# official model card before relying on it.
+type: hf_chat_vlm
+name: qwen3-vl-4b-instruct-nf4
+params:
+  hf_id: Qwen/Qwen3-VL-4B-Instruct
+  revision: null          # copy 'resolved_commit_hash' from the smoke output after the first load
+  quantize: 4bit          # language model only
+  quantize_vision: false
+  dtype: bfloat16
+  device: 0
+  blind_mode: text_only   # true language-only baseline (no image in the message)
+  yes_no_suffix: " Answer with Yes or No."

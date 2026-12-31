@@ -1,0 +1,74 @@
+{
+  "config": {
+    "name": "coco_masking_qwen3vl_dev",
+    "task": "coco_masking",
+    "model": {
+      "type": "hf_chat_vlm",
+      "name": "qwen3-vl-4b-instruct-nf4",
+      "params": {
+        "hf_id": "Qwen/Qwen3-VL-4B-Instruct",
+        "revision": null,
+        "quantize": "4bit",
+        "quantize_vision": false,
+        "dtype": "bfloat16",
+        "device": 0,
+        "blind_mode": "text_only",
+        "yes_no_suffix": " Answer with Yes or No."
+      }
+    },
+    "dataset": {
+      "root": "data/coco",
+      "split": "val2017",
+      "split_seed": 0,
+      "our_split": "dev",
+      "n_images": 100,
+      "seed": 0,
+      "min_area_frac": 0.005,
+      "max_area_frac": 0.4
+    },
+    "probe": {
+      "templates": [
+        "Is there {a_obj} in the image?"
+      ],
+      "thresholds_file": "results/pope_style_qwen3vl_dev_20261026-122729/thresholds.json"
+    },
+    "masking": {
+      "fills": [
+        "gray",
+        "blur"
+      ]
+    }
+  },
+  "model_metadata": {
+    "name": "qwen3-vl-4b-instruct-nf4",
+    "hf_id": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": null,
+    "quantize": "4bit",
+    "quantize_vision": false,
+    "dtype": "bfloat16",
+    "device": 0,
+    "blind_mode": "text_only",
+    "blind_gray": 128,
+    "yes_no_suffix": " Answer with Yes or No.",
+    "caption_prompt": "Describe this image briefly.",
+    "system_prompt": null
+  },
+  "git_commit": "4fb2b3b85511fe741cf8a3a8f835eb66e1b44c9f",
+  "python": "3.12.10",
+  "runtime": {
+    "torch": "2.11.0+cu128",
+    "transformers": "5.18.0",
+    "resolved_commit_hash": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+    "quantization_census": {
+      "visual:Linear": 104,
+      "language_model_or_other:Linear4bit": 252,
+      "lm_head:Linear": 1
+    },
+    "vision_quantized": false
+  },
+  "n_rows": 410,
+  "seconds": 581.68391719996,
+  "cache_hits": 762,
+  "cache_misses": 856,
+  "note": "masking is not inpainting; COCO annotations are incomplete; gold answers are not used"
+}

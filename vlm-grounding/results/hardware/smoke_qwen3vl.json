@@ -1,0 +1,82 @@
+{
+  "model": {
+    "name": "qwen3-vl-4b-instruct-nf4",
+    "hf_id": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": null,
+    "quantize": "4bit",
+    "quantize_vision": false,
+    "dtype": "bfloat16",
+    "device": 0,
+    "blind_mode": "text_only",
+    "blind_gray": 128,
+    "yes_no_suffix": " Answer with Yes or No.",
+    "caption_prompt": "Describe this image briefly.",
+    "system_prompt": null
+  },
+  "checks": {
+    "vision tower NOT quantized (quantize_vision=false)": {
+      "pass": true,
+      "detail": "{'visual:Linear': 104, 'language_model_or_other:Linear4bit': 252, 'lm_head:Linear': 1}"
+    },
+    "log-probs finite and <= 0": {
+      "pass": true,
+      "detail": ""
+    },
+    "p(Yes)+p(No) <= 1": {
+      "pass": true,
+      "detail": "1.0000"
+    },
+    "single-forward log-odds == score(Yes)-score(No)": {
+      "pass": true,
+      "detail": "-21.8750 vs -21.8750"
+    },
+    "blind baseline finite": {
+      "pass": true,
+      "detail": "-0.2500"
+    },
+    "greedy decoding deterministic": {
+      "pass": true,
+      "detail": "'No, there is no person in the image.' vs 'No, there is no person in the image.'"
+    },
+    "batch == single decoding": {
+      "pass": true,
+      "detail": "['No, there is no person in the image.', 'No, there is no person in the image.'] vs ['No, there is no person in the image.', 'No, there is no person in the image.']"
+    }
+  },
+  "outputs": {
+    "caption_A": "The image displays a simple, solid red rectangle centered on a plain white background. It has no additional details, textures, or elements, making it a",
+    "vqa_A": "No, there is no person in the image.",
+    "question": "Is there a person in the image?",
+    "score_yes": -21.875,
+    "score_no": 0.0,
+    "logodds_single_forward": -21.875,
+    "logodds_blind": -0.25,
+    "batch": [
+      "No, there is no person in the image.",
+      "No, there is no person in the image."
+    ],
+    "single": [
+      "No, there is no person in the image.",
+      "No, there is no person in the image."
+    ]
+  },
+  "nvidia_smi_used_mib_before_cuda_init": 0.0,
+  "runtime": {
+    "torch": "2.11.0+cu128",
+    "transformers": "5.18.0",
+    "resolved_commit_hash": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+    "quantization_census": {
+      "visual:Linear": 104,
+      "language_model_or_other:Linear4bit": 252,
+      "lm_head:Linear": 1
+    },
+    "vision_quantized": false
+  },
+  "load_seconds": 53.91539529999136,
+  "vram_after_load_gib": 3.268411636352539,
+  "vram_peak_during_load_gib": 3.268411636352539,
+  "yes_no_probes_per_s": 3.2183135946801054,
+  "vram_peak_total_gib": 3.409201145172119,
+  "vram_reserved_gib": 3.486328125,
+  "all_checks_passed": true
+}

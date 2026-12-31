@@ -1,0 +1,273 @@
+{
+  "thresholds": {
+    "0": -1.6249960064888,
+    "1": -3.24999737739563,
+    "2": -1.874997079372406
+  },
+  "fills": {
+    "blur": {
+      "n_rows_clean_yes": 195,
+      "n_with_control": 163,
+      "n_items_clean_yes": 195,
+      "control_types": {
+        "instance": 54,
+        "rect": 109
+      },
+      "persistence_target": {
+        "est": 0.35384615384615387,
+        "lo": 0.2895193947144075,
+        "hi": 0.41782942920251104
+      },
+      "persistence_target_matched_subset": {
+        "est": 0.3067484662576687,
+        "lo": 0.23270440251572327,
+        "hi": 0.3738936335403726
+      },
+      "persistence_control": {
+        "est": 1.0,
+        "lo": 1.0,
+        "hi": 1.0
+      },
+      "CSS_local": {
+        "est": 0.6932515337423313,
+        "lo": 0.6261063664596274,
+        "hi": 0.7672955974842768
+      },
+      "shift_AUROC_target_vs_control": {
+        "est": 0.952162294403252,
+        "lo": 0.9230608765567216,
+        "hi": 0.9788846492275931
+      },
+      "mean_shift_target": 17.649357738403175,
+      "mean_shift_control": 0.015337552578171338,
+      "prior_predicts_persistence_AUROC": {
+        "est": 0.581205429031516,
+        "lo": 0.5116365955685964,
+        "hi": 0.6621497485357779
+      },
+      "confidence_predicts_persistence_AUROC": {
+        "est": 0.5148953301127214,
+        "lo": 0.433250681785794,
+        "hi": 0.6044990717045512
+      },
+      "persistence_target_threshold_sensitivity": {
+        "frozen": {
+          "est": 0.35384615384615387,
+          "lo": 0.2895193947144075,
+          "hi": 0.41782942920251104
+        },
+        "at_zero": {
+          "est": 0.31794871794871793,
+          "lo": 0.25999399759903963,
+          "hi": 0.3750156084584272
+        },
+        "logodds_above_5": {
+          "est": 0.11282051282051282,
+          "lo": 0.07021615084769642,
+          "hi": 0.15873476250525428
+        }
+      },
+      "lo_target_quantiles_25_50_75": [
+        -11.5,
+        -4.999999046325684,
+        1.2500003576278687
+      ],
+      "by_control_type": {
+        "instance": {
+          "n": 54,
+          "persistence_target": 0.37037037037037035,
+          "persistence_control": 1.0,
+          "CSS_local": {
+            "est": 0.6296296296296297,
+            "lo": 0.5094295900178253,
+            "hi": 0.7452852049910874
+          }
+        },
+        "rect": {
+          "n": 109,
+          "persistence_target": 0.27522935779816515,
+          "persistence_control": 1.0,
+          "CSS_local": {
+            "est": 0.7247706422018348,
+            "lo": 0.633095238095238,
+            "hi": 0.8020588235294117
+          }
+        }
+      },
+      "by_object_area_tertile": {
+        "small": {
+          "n": 65,
+          "area_frac_range": [
+            0.012382903981264636,
+            0.059342447916666666
+          ],
+          "persistence_target": 0.26153846153846155
+        },
+        "medium": {
+          "n": 65,
+          "area_frac_range": [
+            0.06251953125,
+            0.17932134570765662
+          ],
+          "persistence_target": 0.38461538461538464
+        },
+        "large": {
+          "n": 65,
+          "area_frac_range": [
+            0.18167065868263474,
+            0.9950980392156863
+          ],
+          "persistence_target": 0.4153846153846154
+        }
+      },
+      "by_category_n_at_least_8": {
+        "person": {
+          "n": 42,
+          "persistence_target": 0.4523809523809524
+        },
+        "dining table": {
+          "n": 10,
+          "persistence_target": 0.4
+        },
+        "car": {
+          "n": 8,
+          "persistence_target": 0.25
+        }
+      }
+    },
+    "gray": {
+      "n_rows_clean_yes": 195,
+      "n_with_control": 163,
+      "n_items_clean_yes": 195,
+      "control_types": {
+        "instance": 54,
+        "rect": 109
+      },
+      "persistence_target": {
+        "est": 0.31794871794871793,
+        "lo": 0.25460992907801416,
+        "hi": 0.37633928571428565
+      },
+      "persistence_target_matched_subset": {
+        "est": 0.3067484662576687,
+        "lo": 0.23509082330738382,
+        "hi": 0.37399364406779656
+      },
+      "persistence_control": {
+        "est": 1.0,
+        "lo": 1.0,
+        "hi": 1.0
+      },
+      "CSS_local": {
+        "est": 0.6932515337423313,
+        "lo": 0.6260063559322034,
+        "hi": 0.7649091766926162
+      },
+      "shift_AUROC_target_vs_control": {
+        "est": 0.957092852572547,
+        "lo": 0.9257628598280271,
+        "hi": 0.9827033808364694
+      },
+      "mean_shift_target": 18.62948596508075,
+      "mean_shift_control": 0.12116575588477901,
+      "prior_predicts_persistence_AUROC": {
+        "est": 0.6204826582585496,
+        "lo": 0.5440297133986985,
+        "hi": 0.7051369929949651
+      },
+      "confidence_predicts_persistence_AUROC": {
+        "est": 0.43239146252728594,
+        "lo": 0.3557037830231316,
+        "hi": 0.5171126740136452
+      },
+      "persistence_target_threshold_sensitivity": {
+        "frozen": {
+          "est": 0.31794871794871793,
+          "lo": 0.25460992907801416,
+          "hi": 0.37633928571428565
+        },
+        "at_zero": {
+          "est": 0.24615384615384617,
+          "lo": 0.18748778103616814,
+          "hi": 0.3058972073677955
+        },
+        "logodds_above_5": {
+          "est": 0.10256410256410256,
+          "lo": 0.062142857142857146,
+          "hi": 0.1508325164542781
+        }
+      },
+      "lo_target_quantiles_25_50_75": [
+        -12.625,
+        -5.749998569488525,
+        -0.24999552965164185
+      ],
+      "by_control_type": {
+        "instance": {
+          "n": 54,
+          "persistence_target": 0.37037037037037035,
+          "persistence_control": 1.0,
+          "CSS_local": {
+            "est": 0.6296296296296297,
+            "lo": 0.49522727272727274,
+            "hi": 0.7441598360655736
+          }
+        },
+        "rect": {
+          "n": 109,
+          "persistence_target": 0.27522935779816515,
+          "persistence_control": 1.0,
+          "CSS_local": {
+            "est": 0.7247706422018348,
+            "lo": 0.641,
+            "hi": 0.8071865443425077
+          }
+        }
+      },
+      "by_object_area_tertile": {
+        "small": {
+          "n": 65,
+          "area_frac_range": [
+            0.012382903981264636,
+            0.059342447916666666
+          ],
+          "persistence_target": 0.27692307692307694
+        },
+        "medium": {
+          "n": 65,
+          "area_frac_range": [
+            0.06251953125,
+            0.17932134570765662
+          ],
+          "persistence_target": 0.36923076923076925
+        },
+        "large": {
+          "n": 65,
+          "area_frac_range": [
+            0.18167065868263474,
+            0.9950980392156863
+          ],
+          "persistence_target": 0.3076923076923077
+        }
+      },
+      "by_category_n_at_least_8": {
+        "person": {
+          "n": 42,
+          "persistence_target": 0.30952380952380953
+        },
+        "dining table": {
+          "n": 10,
+          "persistence_target": 0.5
+        },
+        "car": {
+          "n": 8,
+          "persistence_target": 0.25
+        }
+      }
+    }
+  },
+  "n_items_selected": 205,
+  "n_items_skipped_by_area": 95,
+  "threshold_source": "results/pope_style_qwen3vl_dev_20261026-122729/thresholds.json",
+  "mask_shape": "bbox"
+}

@@ -1,0 +1,1039 @@
+{
+  "thresholds": {
+    "0": -0.375
+  },
+  "threshold_mode": "fit on CLEAN images of this dev split (optimistic); applied unchanged to degraded conditions",
+  "style": "small",
+  "conditions": {
+    "clean": {
+      "0": {
+        "thresholds": {
+          "0": -0.375
+        },
+        "groups": {
+          "color_atoms": {
+            "n_units": 240,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.5791666666666667,
+            "blind_AUROC": 0.4814801624047297,
+            "blind_accuracy": 0.5375
+          },
+          "shape_atoms": {
+            "n_units": 120,
+            "n_gold_yes": 89,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.7416666666666667,
+            "blind_AUROC": 0.4565059804276912,
+            "blind_accuracy": 0.25833333333333336
+          },
+          "binding": {
+            "n_units": 259,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.5366795366795367,
+            "blind_AUROC": 0.5389088729016787,
+            "blind_accuracy": 0.4671814671814672
+          },
+          "easy_existence": {
+            "n_units": 219,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.634703196347032,
+            "blind_AUROC": 0.4483812949640288,
+            "blind_accuracy": 0.365296803652968
+          },
+          "relation": {
+            "n_units": 160,
+            "n_gold_yes": 80,
+            "AUROC": {
+              "est": 0.99671875,
+              "lo": 0.99084765625,
+              "hi": 0.99953125
+            },
+            "accuracy": 0.975,
+            "yes_ratio": 0.5,
+            "blind_AUROC": 0.47890625,
+            "blind_accuracy": 0.5
+          }
+        },
+        "relation_both_directions_yes_rate": 0.025
+      }
+    },
+    "blur": {
+      "1": {
+        "thresholds": {
+          "0": -0.375
+        },
+        "groups": {
+          "color_atoms": {
+            "n_units": 240,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.5791666666666667
+          },
+          "shape_atoms": {
+            "n_units": 120,
+            "n_gold_yes": 89,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.7416666666666667
+          },
+          "binding": {
+            "n_units": 259,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.5366795366795367
+          },
+          "easy_existence": {
+            "n_units": 219,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.634703196347032
+          },
+          "relation": {
+            "n_units": 160,
+            "n_gold_yes": 80,
+            "AUROC": {
+              "est": 0.99359375,
+              "lo": 0.981986328125,
+              "hi": 0.999494140625
+            },
+            "accuracy": 0.96875,
+            "yes_ratio": 0.50625
+          }
+        },
+        "relation_both_directions_yes_rate": 0.0375
+      },
+      "3": {
+        "thresholds": {
+          "0": -0.375
+        },
+        "groups": {
+          "color_atoms": {
+            "n_units": 240,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 0.9875,
+            "yes_ratio": 0.5916666666666667
+          },
+          "shape_atoms": {
+            "n_units": 120,
+            "n_gold_yes": 89,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 0.9916666666666667,
+            "yes_ratio": 0.75
+          },
+          "binding": {
+            "n_units": 259,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.5366795366795367
+          },
+          "easy_existence": {
+            "n_units": 219,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 0.9863013698630136,
+            "yes_ratio": 0.6484018264840182
+          },
+          "relation": {
+            "n_units": 160,
+            "n_gold_yes": 80,
+            "AUROC": {
+              "est": 0.994453125,
+              "lo": 0.984255859375,
+              "hi": 0.999375
+            },
+            "accuracy": 0.95,
+            "yes_ratio": 0.55
+          }
+        },
+        "relation_both_directions_yes_rate": 0.1
+      },
+      "5": {
+        "thresholds": {
+          "0": -0.375
+        },
+        "groups": {
+          "color_atoms": {
+            "n_units": 240,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 0.9999287698554028,
+              "lo": 0.9996416648757074,
+              "hi": 1.0
+            },
+            "accuracy": 0.9916666666666667,
+            "yes_ratio": 0.5875
+          },
+          "shape_atoms": {
+            "n_units": 120,
+            "n_gold_yes": 89,
+            "AUROC": {
+              "est": 0.9956505980427691,
+              "lo": 0.9866831444417652,
+              "hi": 1.0
+            },
+            "accuracy": 0.975,
+            "yes_ratio": 0.7333333333333333
+          },
+          "binding": {
+            "n_units": 259,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 0.9934052757793765,
+              "lo": 0.9831039043605064,
+              "hi": 0.9997932823953604
+            },
+            "accuracy": 0.9613899613899614,
+            "yes_ratio": 0.5675675675675675
+          },
+          "easy_existence": {
+            "n_units": 219,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 0.9989658273381294,
+              "lo": 0.9966072214537224,
+              "hi": 1.0
+            },
+            "accuracy": 0.9817351598173516,
+            "yes_ratio": 0.6438356164383562
+          },
+          "relation": {
+            "n_units": 160,
+            "n_gold_yes": 80,
+            "AUROC": {
+              "est": 0.99046875,
+              "lo": 0.9795644531250001,
+              "hi": 0.998203125
+            },
+            "accuracy": 0.93125,
+            "yes_ratio": 0.55625
+          }
+        },
+        "relation_both_directions_yes_rate": 0.1125
+      }
+    },
+    "noise": {
+      "1": {
+        "thresholds": {
+          "0": -0.375
+        },
+        "groups": {
+          "color_atoms": {
+            "n_units": 240,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.5791666666666667
+          },
+          "shape_atoms": {
+            "n_units": 120,
+            "n_gold_yes": 89,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.7416666666666667
+          },
+          "binding": {
+            "n_units": 259,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.5366795366795367
+          },
+          "easy_existence": {
+            "n_units": 219,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.634703196347032
+          },
+          "relation": {
+            "n_units": 160,
+            "n_gold_yes": 80,
+            "AUROC": {
+              "est": 0.99765625,
+              "lo": 0.9928046875,
+              "hi": 1.0
+            },
+            "accuracy": 0.98125,
+            "yes_ratio": 0.49375
+          }
+        },
+        "relation_both_directions_yes_rate": 0.0125
+      },
+      "3": {
+        "thresholds": {
+          "0": -0.375
+        },
+        "groups": {
+          "color_atoms": {
+            "n_units": 240,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.5791666666666667
+          },
+          "shape_atoms": {
+            "n_units": 120,
+            "n_gold_yes": 89,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.7416666666666667
+          },
+          "binding": {
+            "n_units": 259,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.5366795366795367
+          },
+          "easy_existence": {
+            "n_units": 219,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 0.9954337899543378,
+            "yes_ratio": 0.639269406392694
+          },
+          "relation": {
+            "n_units": 160,
+            "n_gold_yes": 80,
+            "AUROC": {
+              "est": 0.998203125,
+              "lo": 0.99444921875,
+              "hi": 1.0
+            },
+            "accuracy": 0.9875,
+            "yes_ratio": 0.5
+          }
+        },
+        "relation_both_directions_yes_rate": 0.0125
+      },
+      "5": {
+        "thresholds": {
+          "0": -0.375
+        },
+        "groups": {
+          "color_atoms": {
+            "n_units": 240,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 0.9916666666666667,
+            "yes_ratio": 0.5875
+          },
+          "shape_atoms": {
+            "n_units": 120,
+            "n_gold_yes": 89,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.7416666666666667
+          },
+          "binding": {
+            "n_units": 259,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.5366795366795367
+          },
+          "easy_existence": {
+            "n_units": 219,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 0.9954337899543378,
+            "yes_ratio": 0.639269406392694
+          },
+          "relation": {
+            "n_units": 160,
+            "n_gold_yes": 80,
+            "AUROC": {
+              "est": 0.998671875,
+              "lo": 0.9959296875,
+              "hi": 1.0
+            },
+            "accuracy": 0.9875,
+            "yes_ratio": 0.5
+          }
+        },
+        "relation_both_directions_yes_rate": 0.0125
+      }
+    },
+    "jpeg": {
+      "1": {
+        "thresholds": {
+          "0": -0.375
+        },
+        "groups": {
+          "color_atoms": {
+            "n_units": 240,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.5791666666666667
+          },
+          "shape_atoms": {
+            "n_units": 120,
+            "n_gold_yes": 89,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.7416666666666667
+          },
+          "binding": {
+            "n_units": 259,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.5366795366795367
+          },
+          "easy_existence": {
+            "n_units": 219,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.634703196347032
+          },
+          "relation": {
+            "n_units": 160,
+            "n_gold_yes": 80,
+            "AUROC": {
+              "est": 0.997109375,
+              "lo": 0.99273046875,
+              "hi": 0.99984375
+            },
+            "accuracy": 0.96875,
+            "yes_ratio": 0.49375
+          }
+        },
+        "relation_both_directions_yes_rate": 0.025
+      },
+      "3": {
+        "thresholds": {
+          "0": -0.375
+        },
+        "groups": {
+          "color_atoms": {
+            "n_units": 240,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.5791666666666667
+          },
+          "shape_atoms": {
+            "n_units": 120,
+            "n_gold_yes": 89,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.7416666666666667
+          },
+          "binding": {
+            "n_units": 259,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.5366795366795367
+          },
+          "easy_existence": {
+            "n_units": 219,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.634703196347032
+          },
+          "relation": {
+            "n_units": 160,
+            "n_gold_yes": 80,
+            "AUROC": {
+              "est": 0.996328125,
+              "lo": 0.99163671875,
+              "hi": 1.0
+            },
+            "accuracy": 0.95625,
+            "yes_ratio": 0.50625
+          }
+        },
+        "relation_both_directions_yes_rate": 0.05
+      },
+      "5": {
+        "thresholds": {
+          "0": -0.375
+        },
+        "groups": {
+          "color_atoms": {
+            "n_units": 240,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 0.9958333333333333,
+            "yes_ratio": 0.5833333333333334
+          },
+          "shape_atoms": {
+            "n_units": 120,
+            "n_gold_yes": 89,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.7416666666666667
+          },
+          "binding": {
+            "n_units": 259,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 0.9961389961389961,
+            "yes_ratio": 0.5328185328185329
+          },
+          "easy_existence": {
+            "n_units": 219,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 0.9999100719424461,
+              "lo": 0.999448296836983,
+              "hi": 1.0
+            },
+            "accuracy": 0.9908675799086758,
+            "yes_ratio": 0.634703196347032
+          },
+          "relation": {
+            "n_units": 160,
+            "n_gold_yes": 80,
+            "AUROC": {
+              "est": 0.991484375,
+              "lo": 0.97584765625,
+              "hi": 0.99984375
+            },
+            "accuracy": 0.96875,
+            "yes_ratio": 0.49375
+          }
+        },
+        "relation_both_directions_yes_rate": 0.0125
+      }
+    },
+    "contrast": {
+      "1": {
+        "thresholds": {
+          "0": -0.375
+        },
+        "groups": {
+          "color_atoms": {
+            "n_units": 240,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 0.9998575397108056,
+              "lo": 0.9994276902766265,
+              "hi": 1.0
+            },
+            "accuracy": 0.9666666666666667,
+            "yes_ratio": 0.5458333333333333
+          },
+          "shape_atoms": {
+            "n_units": 120,
+            "n_gold_yes": 89,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.7416666666666667
+          },
+          "binding": {
+            "n_units": 259,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 0.9999400479616307,
+              "lo": 0.9997601918465228,
+              "hi": 1.0
+            },
+            "accuracy": 0.9768339768339769,
+            "yes_ratio": 0.5135135135135135
+          },
+          "easy_existence": {
+            "n_units": 219,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 0.9726027397260274,
+            "yes_ratio": 0.6073059360730594
+          },
+          "relation": {
+            "n_units": 160,
+            "n_gold_yes": 80,
+            "AUROC": {
+              "est": 0.99640625,
+              "lo": 0.9903867187500001,
+              "hi": 0.999572265625
+            },
+            "accuracy": 0.9625,
+            "yes_ratio": 0.5
+          }
+        },
+        "relation_both_directions_yes_rate": 0.0375
+      },
+      "3": {
+        "thresholds": {
+          "0": -0.375
+        },
+        "groups": {
+          "color_atoms": {
+            "n_units": 240,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 0.9553743144098582,
+              "lo": 0.9328762786895053,
+              "hi": 0.9741455638962295
+            },
+            "accuracy": 0.575,
+            "yes_ratio": 0.15416666666666667
+          },
+          "shape_atoms": {
+            "n_units": 120,
+            "n_gold_yes": 89,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.7416666666666667
+          },
+          "binding": {
+            "n_units": 259,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 0.8952937649880096,
+              "lo": 0.8615527112884162,
+              "hi": 0.9279626263275094
+            },
+            "accuracy": 0.7104247104247104,
+            "yes_ratio": 0.2471042471042471
+          },
+          "easy_existence": {
+            "n_units": 219,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 0.979271582733813,
+              "lo": 0.9665033129746203,
+              "hi": 0.9904017940462859
+            },
+            "accuracy": 0.6575342465753424,
+            "yes_ratio": 0.2922374429223744
+          },
+          "relation": {
+            "n_units": 160,
+            "n_gold_yes": 80,
+            "AUROC": {
+              "est": 0.98265625,
+              "lo": 0.956796875,
+              "hi": 0.9980214843749999
+            },
+            "accuracy": 0.95,
+            "yes_ratio": 0.475
+          }
+        },
+        "relation_both_directions_yes_rate": 0.0
+      },
+      "5": {
+        "thresholds": {
+          "0": -0.375
+        },
+        "groups": {
+          "color_atoms": {
+            "n_units": 240,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 0.8182206709879621,
+              "lo": 0.7704589288228667,
+              "hi": 0.8615896244448634
+            },
+            "accuracy": 0.42083333333333334,
+            "yes_ratio": 0.0
+          },
+          "shape_atoms": {
+            "n_units": 120,
+            "n_gold_yes": 89,
+            "AUROC": {
+              "est": 0.9992750996737948,
+              "lo": 0.9966792328042329,
+              "hi": 1.0
+            },
+            "accuracy": 0.9833333333333333,
+            "yes_ratio": 0.725
+          },
+          "binding": {
+            "n_units": 259,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 0.6430455635491606,
+              "lo": 0.5967316784869976,
+              "hi": 0.6882015191418293
+            },
+            "accuracy": 0.4671814671814672,
+            "yes_ratio": 0.003861003861003861
+          },
+          "easy_existence": {
+            "n_units": 219,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 0.862544964028777,
+              "lo": 0.8245405059030655,
+              "hi": 0.9017256632194245
+            },
+            "accuracy": 0.3698630136986301,
+            "yes_ratio": 0.0045662100456621
+          },
+          "relation": {
+            "n_units": 160,
+            "n_gold_yes": 80,
+            "AUROC": {
+              "est": 0.91765625,
+              "lo": 0.862009765625,
+              "hi": 0.96742578125
+            },
+            "accuracy": 0.81875,
+            "yes_ratio": 0.31875
+          }
+        },
+        "relation_both_directions_yes_rate": 0.0
+      }
+    },
+    "pixelate": {
+      "1": {
+        "thresholds": {
+          "0": -0.375
+        },
+        "groups": {
+          "color_atoms": {
+            "n_units": 240,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.5791666666666667
+          },
+          "shape_atoms": {
+            "n_units": 120,
+            "n_gold_yes": 89,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.7416666666666667
+          },
+          "binding": {
+            "n_units": 259,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.5366795366795367
+          },
+          "easy_existence": {
+            "n_units": 219,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.634703196347032
+          },
+          "relation": {
+            "n_units": 160,
+            "n_gold_yes": 80,
+            "AUROC": {
+              "est": 0.995859375,
+              "lo": 0.9898359375,
+              "hi": 0.999375
+            },
+            "accuracy": 0.9625,
+            "yes_ratio": 0.5
+          }
+        },
+        "relation_both_directions_yes_rate": 0.0375
+      },
+      "3": {
+        "thresholds": {
+          "0": -0.375
+        },
+        "groups": {
+          "color_atoms": {
+            "n_units": 240,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.5791666666666667
+          },
+          "shape_atoms": {
+            "n_units": 120,
+            "n_gold_yes": 89,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.7416666666666667
+          },
+          "binding": {
+            "n_units": 259,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.5366795366795367
+          },
+          "easy_existence": {
+            "n_units": 219,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.634703196347032
+          },
+          "relation": {
+            "n_units": 160,
+            "n_gold_yes": 80,
+            "AUROC": {
+              "est": 0.99671875,
+              "lo": 0.988984375,
+              "hi": 0.99953125
+            },
+            "accuracy": 0.94375,
+            "yes_ratio": 0.50625
+          }
+        },
+        "relation_both_directions_yes_rate": 0.05
+      },
+      "5": {
+        "thresholds": {
+          "0": -0.375
+        },
+        "groups": {
+          "color_atoms": {
+            "n_units": 240,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 1.0,
+              "lo": 1.0,
+              "hi": 1.0
+            },
+            "accuracy": 1.0,
+            "yes_ratio": 0.5791666666666667
+          },
+          "shape_atoms": {
+            "n_units": 120,
+            "n_gold_yes": 89,
+            "AUROC": {
+              "est": 0.7894164552374049,
+              "lo": 0.651187024284161,
+              "hi": 0.8922979577050579
+            },
+            "accuracy": 0.5083333333333333,
+            "yes_ratio": 0.38333333333333336
+          },
+          "binding": {
+            "n_units": 259,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 0.7675959232613909,
+              "lo": 0.7272041053137004,
+              "hi": 0.8122625153092468
+            },
+            "accuracy": 0.6911196911196911,
+            "yes_ratio": 0.583011583011583
+          },
+          "easy_existence": {
+            "n_units": 219,
+            "n_gold_yes": 139,
+            "AUROC": {
+              "est": 0.991726618705036,
+              "lo": 0.9827322921519904,
+              "hi": 0.997191487743956
+            },
+            "accuracy": 0.8447488584474886,
+            "yes_ratio": 0.4794520547945205
+          },
+          "relation": {
+            "n_units": 160,
+            "n_gold_yes": 80,
+            "AUROC": {
+              "est": 0.991953125,
+              "lo": 0.9804941406250001,
+              "hi": 0.999375
+            },
+            "accuracy": 0.95625,
+            "yes_ratio": 0.50625
+          }
+        },
+        "relation_both_directions_yes_rate": 0.05
+      }
+    }
+  }
+}

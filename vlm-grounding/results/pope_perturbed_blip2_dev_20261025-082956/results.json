@@ -1,0 +1,220 @@
+{
+  "thresholds": {
+    "0": 0.01171875
+  },
+  "n_templates": 1,
+  "conditions": {
+    "blur": {
+      "1": {
+        "n_items": 1200,
+        "AUROC": 0.6958722222222222,
+        "AUROC_drop_vs_clean": {
+          "est": 0.07988703703703703,
+          "lo": 0.05313782407407409,
+          "hi": 0.1075614814814815
+        },
+        "accuracy": 0.675,
+        "yes_ratio": 0.35,
+        "consistency_with_clean": 0.7908333333333334,
+        "mean_abs_logodds_change": 0.1909179685016473
+      },
+      "3": {
+        "n_items": 1200,
+        "AUROC": 0.6441851851851852,
+        "AUROC_drop_vs_clean": {
+          "est": 0.13157407407407407,
+          "lo": 0.09735777777777778,
+          "hi": 0.16392171296296296
+        },
+        "accuracy": 0.6675,
+        "yes_ratio": 0.3275,
+        "consistency_with_clean": 0.7116666666666667,
+        "mean_abs_logodds_change": 0.23574869925777117
+      },
+      "5": {
+        "n_items": 1200,
+        "AUROC": 0.5987907407407408,
+        "AUROC_drop_vs_clean": {
+          "est": 0.17696851851851847,
+          "lo": 0.14048643518518522,
+          "hi": 0.20597370370370371
+        },
+        "accuracy": 0.6825,
+        "yes_ratio": 0.21416666666666667,
+        "consistency_with_clean": 0.6666666666666666,
+        "mean_abs_logodds_change": 0.26324218764901164
+      }
+    },
+    "noise": {
+      "1": {
+        "n_items": 1200,
+        "AUROC": 0.7762092592592592,
+        "AUROC_drop_vs_clean": {
+          "est": -0.00044999999999995044,
+          "lo": -0.014271250000000029,
+          "hi": 0.015094583333333309
+        },
+        "accuracy": 0.7283333333333334,
+        "yes_ratio": 0.35,
+        "consistency_with_clean": 0.9125,
+        "mean_abs_logodds_change": 0.07888671919703484
+      },
+      "3": {
+        "n_items": 1200,
+        "AUROC": 0.7809777777777778,
+        "AUROC_drop_vs_clean": {
+          "est": -0.005218518518518511,
+          "lo": -0.021582777777777857,
+          "hi": 0.011231851851851838
+        },
+        "accuracy": 0.745,
+        "yes_ratio": 0.335,
+        "consistency_with_clean": 0.8741666666666666,
+        "mean_abs_logodds_change": 0.09854817817608516
+      },
+      "5": {
+        "n_items": 1200,
+        "AUROC": 0.7733185185185185,
+        "AUROC_drop_vs_clean": {
+          "est": 0.0024407407407407433,
+          "lo": -0.014533703703703691,
+          "hi": 0.018830092592592607
+        },
+        "accuracy": 0.7525,
+        "yes_ratio": 0.2758333333333333,
+        "consistency_with_clean": 0.86,
+        "mean_abs_logodds_change": 0.12701171944538753
+      }
+    },
+    "jpeg": {
+      "1": {
+        "n_items": 1200,
+        "AUROC": 0.670725925925926,
+        "AUROC_drop_vs_clean": {
+          "est": 0.10503333333333331,
+          "lo": 0.0775944907407407,
+          "hi": 0.13347083333333337
+        },
+        "accuracy": 0.6458333333333334,
+        "yes_ratio": 0.3825,
+        "consistency_with_clean": 0.735,
+        "mean_abs_logodds_change": 0.20570963536699613
+      },
+      "3": {
+        "n_items": 1200,
+        "AUROC": 0.6854148148148148,
+        "AUROC_drop_vs_clean": {
+          "est": 0.09034444444444445,
+          "lo": 0.061906944444444445,
+          "hi": 0.11703768518518518
+        },
+        "accuracy": 0.6275,
+        "yes_ratio": 0.44416666666666665,
+        "consistency_with_clean": 0.77,
+        "mean_abs_logodds_change": 0.18576822976271312
+      },
+      "5": {
+        "n_items": 1200,
+        "AUROC": 0.6366592592592593,
+        "AUROC_drop_vs_clean": {
+          "est": 0.1391,
+          "lo": 0.1084003240740741,
+          "hi": 0.17037675925925924
+        },
+        "accuracy": 0.5,
+        "yes_ratio": 0.625,
+        "consistency_with_clean": 0.6341666666666667,
+        "mean_abs_logodds_change": 0.29115885590513546
+      }
+    },
+    "contrast": {
+      "1": {
+        "n_items": 1200,
+        "AUROC": 0.7713444444444445,
+        "AUROC_drop_vs_clean": {
+          "est": 0.00441481481481476,
+          "lo": -0.006393518518518543,
+          "hi": 0.01607634259259261
+        },
+        "accuracy": 0.7166666666666667,
+        "yes_ratio": 0.37333333333333335,
+        "consistency_with_clean": 0.9225,
+        "mean_abs_logodds_change": 0.06785807147622108
+      },
+      "3": {
+        "n_items": 1200,
+        "AUROC": 0.7698851851851852,
+        "AUROC_drop_vs_clean": {
+          "est": 0.005874074074074032,
+          "lo": -0.008960740740740741,
+          "hi": 0.019717870370370334
+        },
+        "accuracy": 0.715,
+        "yes_ratio": 0.37833333333333335,
+        "consistency_with_clean": 0.8791666666666667,
+        "mean_abs_logodds_change": 0.09891927048563957
+      },
+      "5": {
+        "n_items": 1200,
+        "AUROC": 0.7367444444444444,
+        "AUROC_drop_vs_clean": {
+          "est": 0.039014814814814835,
+          "lo": 0.02053930555555557,
+          "hi": 0.05817208333333337
+        },
+        "accuracy": 0.7308333333333333,
+        "yes_ratio": 0.30916666666666665,
+        "consistency_with_clean": 0.8216666666666667,
+        "mean_abs_logodds_change": 0.1497395832836628
+      }
+    },
+    "pixelate": {
+      "1": {
+        "n_items": 1200,
+        "AUROC": 0.7422648148148148,
+        "AUROC_drop_vs_clean": {
+          "est": 0.03349444444444449,
+          "lo": 0.016982453703703673,
+          "hi": 0.050070694444444404
+        },
+        "accuracy": 0.7258333333333333,
+        "yes_ratio": 0.29083333333333333,
+        "consistency_with_clean": 0.8183333333333334,
+        "mean_abs_logodds_change": 0.15476562455296516
+      },
+      "3": {
+        "n_items": 1200,
+        "AUROC": 0.6995388888888889,
+        "AUROC_drop_vs_clean": {
+          "est": 0.07622037037037033,
+          "lo": 0.05338981481481481,
+          "hi": 0.09948435185185185
+        },
+        "accuracy": 0.685,
+        "yes_ratio": 0.35,
+        "consistency_with_clean": 0.7658333333333334,
+        "mean_abs_logodds_change": 0.2112109371026357
+      },
+      "5": {
+        "n_items": 1200,
+        "AUROC": 0.6577333333333333,
+        "AUROC_drop_vs_clean": {
+          "est": 0.11802592592592598,
+          "lo": 0.08255499999999999,
+          "hi": 0.14799666666666664
+        },
+        "accuracy": 0.7208333333333333,
+        "yes_ratio": 0.2125,
+        "consistency_with_clean": 0.7183333333333334,
+        "mean_abs_logodds_change": 0.24132161473234495
+      }
+    }
+  },
+  "clean": {
+    "n_items": 1200,
+    "AUROC": 0.7757592592592593,
+    "accuracy": 0.7408333333333333,
+    "yes_ratio": 0.3441666666666667
+  },
+  "threshold_mode": "fit on CLEAN images of this dev split (optimistic); applied unchanged to all degraded conditions"
+}

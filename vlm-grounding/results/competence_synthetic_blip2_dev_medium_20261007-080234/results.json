@@ -1,0 +1,76 @@
+{
+  "thresholds": {
+    "0": 0.20703125,
+    "1": -0.04296875,
+    "2": 0.27734375
+  },
+  "groups": {
+    "color_atoms": {
+      "n_units": 219,
+      "n_gold_yes": 99,
+      "AUROC": {
+        "est": 0.7923400673400673,
+        "lo": 0.7370479071482963,
+        "hi": 0.8442421875
+      },
+      "accuracy": 0.6514459665144597,
+      "yes_ratio": 0.669710806697108,
+      "blind_AUROC": 0.5041666666666667,
+      "blind_accuracy": 0.5403348554033486
+    },
+    "shape_atoms": {
+      "n_units": 120,
+      "n_gold_yes": 89,
+      "AUROC": {
+        "est": 0.7415730337078652,
+        "lo": 0.7014970567995834,
+        "hi": 0.7953998512704503
+      },
+      "accuracy": 0.5472222222222222,
+      "yes_ratio": 0.38333333333333336,
+      "blind_AUROC": 0.44200797390358826,
+      "blind_accuracy": 0.25833333333333336
+    },
+    "binding": {
+      "n_units": 198,
+      "n_gold_yes": 99,
+      "AUROC": {
+        "est": 0.5020406081012142,
+        "lo": 0.480046546539555,
+        "hi": 0.521861775147929
+      },
+      "accuracy": 0.5303030303030303,
+      "yes_ratio": 0.48484848484848486,
+      "blind_AUROC": 0.48627691051933475,
+      "blind_accuracy": 0.5
+    },
+    "easy_existence": {
+      "n_units": 179,
+      "n_gold_yes": 99,
+      "AUROC": {
+        "est": 0.7780934343434344,
+        "lo": 0.7181559466019418,
+        "hi": 0.8386273521505375
+      },
+      "accuracy": 0.644320297951583,
+      "yes_ratio": 0.37243947858473003,
+      "blind_AUROC": 0.47929292929292927,
+      "blind_accuracy": 0.44692737430167595
+    },
+    "relation": {
+      "n_units": 108,
+      "n_gold_yes": 54,
+      "AUROC": {
+        "est": 0.4569615912208505,
+        "lo": 0.39548431625939845,
+        "hi": 0.5202412962962962
+      },
+      "accuracy": 0.5,
+      "yes_ratio": 1.0,
+      "blind_AUROC": 0.6051097393689986,
+      "blind_accuracy": 0.5308641975308642
+    }
+  },
+  "relation_both_directions_yes_rate": 1.0,
+  "threshold_mode": "fit on this dev split (optimistic; development only)"
+}

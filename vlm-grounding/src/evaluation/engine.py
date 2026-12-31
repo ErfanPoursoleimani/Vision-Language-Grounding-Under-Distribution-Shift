@@ -99,4 +99,9 @@ def _compdeg(cfg, model, out_root, **kw):
     return run_synthetic_competence_degraded(cfg, model, out_root, **kw)
 
 
-TASKS = {"synthetic_competence_degraded": _compdeg, "pope_perturbed": _pert, "pope_style": run_pope_style, "counterfactual_synthetic": _cf, "synthetic_competence": _comp}
+def _mask(cfg, model, out_root, **kw):
+    from .masking import run_coco_masking
+    return run_coco_masking(cfg, model, out_root, **kw)
+
+
+TASKS = {"coco_masking": _mask, "synthetic_competence_degraded": _compdeg, "pope_perturbed": _pert, "pope_style": run_pope_style, "counterfactual_synthetic": _cf, "synthetic_competence": _comp}

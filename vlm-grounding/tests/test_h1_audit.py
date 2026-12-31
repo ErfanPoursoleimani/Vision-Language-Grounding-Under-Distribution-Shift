@@ -121,7 +121,8 @@ def test_merge_audits_reports_conflicts_and_later_wins():
     a = [{"image_id": "1", "category": "cup", "verdict": "yes"}, {"image_id": "2", "category": "dog", "verdict": "no"},
          {"image_id": "3", "category": "car", "verdict": ""}]
     b = [{"image_id": "1", "category": "cup", "verdict": "no"}, {"image_id": "4", "category": "tv", "verdict": "?"}]
-    rows, conflicts = merge_audits([a, b])
+    rows, conflicts, n_overlap = merge_audits([a, b])
+    assert n_overlap == 1
     d = {(int(r["image_id"]), r["category"]): r["verdict"] for r in rows}
     assert d == {(1, "cup"): "hallucination", (2, "dog"): "hallucination", (4, "tv"): "ambiguous"}   # blank ignored, later wins
     assert conflicts == [{"image_id": 1, "category": "cup", "earlier": "present_unannotated", "later": "hallucination"}]

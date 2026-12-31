@@ -1,0 +1,68 @@
+{
+  "config": {
+    "name": "competence_synthetic_qwen3vl_dev_small",
+    "task": "synthetic_competence",
+    "model": {
+      "type": "hf_chat_vlm",
+      "name": "qwen3-vl-4b-instruct-nf4",
+      "params": {
+        "hf_id": "Qwen/Qwen3-VL-4B-Instruct",
+        "revision": null,
+        "quantize": "4bit",
+        "quantize_vision": false,
+        "dtype": "bfloat16",
+        "device": 0,
+        "blind_mode": "text_only",
+        "yes_no_suffix": " Answer with Yes or No."
+      }
+    },
+    "dataset": {
+      "our_split": "dev",
+      "n_scenes": 40,
+      "seed": 0,
+      "split_seed": 0,
+      "style": "small"
+    },
+    "probe": {
+      "templates": [
+        0,
+        1,
+        2
+      ],
+      "blind_baseline": true
+    }
+  },
+  "model_metadata": {
+    "name": "qwen3-vl-4b-instruct-nf4",
+    "hf_id": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": null,
+    "quantize": "4bit",
+    "quantize_vision": false,
+    "dtype": "bfloat16",
+    "device": 0,
+    "blind_mode": "text_only",
+    "blind_gray": 128,
+    "yes_no_suffix": " Answer with Yes or No.",
+    "caption_prompt": "Describe this image briefly.",
+    "system_prompt": null
+  },
+  "git_commit": "456fe31736c514e4043b5896cf07d9c8e9785edc",
+  "python": "3.12.10",
+  "runtime": {
+    "torch": "2.11.0+cu128",
+    "transformers": "5.18.0",
+    "resolved_commit_hash": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+    "quantization_census": {
+      "visual:Linear": 104,
+      "language_model_or_other:Linear4bit": 252,
+      "lm_head:Linear": 1
+    },
+    "vision_quantized": false
+  },
+  "n_scenes": 40,
+  "n_rows": 2577,
+  "seconds": 909.256604299997,
+  "cache_hits": 2172,
+  "cache_misses": 2982,
+  "threshold_mode": "fit on this dev split (optimistic; development only)"
+}

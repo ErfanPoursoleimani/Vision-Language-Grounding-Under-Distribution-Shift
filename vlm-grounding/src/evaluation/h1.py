@@ -46,21 +46,24 @@ def audit_summary(audit_rows: List[dict]) -> dict:
 
 
 def merge_audits(files: List[List[dict]]) -> tuple:
-    """Merge audit CSVs (later files win on conflicts). Returns (rows, conflicts) where conflicts lists items judged
-    differently in two files: a direct measure of how consistent the human judgement is."""
+    """Merge audit CSVs (later files win on conflicts). Returns (rows, conflicts, n_overlap): n_overlap = items judged in
+    more than one file, conflicts = those judged differently (a direct measure of how consistent the human judgement is)."""
     seen: dict = {}
     conflicts = []
+    n_files_judging: dict = {}
     for rows in files:
         for r in rows:
             v = normalize_verdict(r.get("verdict"))
             if not v:
                 continue
             k = (int(r["image_id"]), r["category"])
+            n_files_judging[k] = n_files_judging.get(k, 0) + 1
             if k in seen and seen[k][0] != v:
                 conflicts.append({"image_id": k[0], "category": k[1], "earlier": seen[k][0], "later": v})
             seen[k] = (v, r)
     merged = [{**r, "verdict": v} for v, r in seen.values()]
-    return merged, conflicts
+    n_overlap = sum(1 for c in n_files_judging.values() if c > 1)
+    return merged, conflicts, n_overlap
 
 
 def apply_audit(items: List[dict], audit_rows: List[dict]) -> List[dict]:

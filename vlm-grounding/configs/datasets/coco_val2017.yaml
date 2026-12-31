@@ -1,0 +1,7 @@
+# Expected layout:  data/coco/val2017/*.jpg   data/coco/annotations/instances_val2017.json
+root: data/coco
+split: val2017
+split_seed: 0        # dev/test assignment by hashed image id: 20% dev (prompt/threshold tuning), 80% test
+our_split: dev       # use 'dev' while developing; 'test' runs are written to results/test_access_log.jsonl
+n_images: 200
+seed: 0

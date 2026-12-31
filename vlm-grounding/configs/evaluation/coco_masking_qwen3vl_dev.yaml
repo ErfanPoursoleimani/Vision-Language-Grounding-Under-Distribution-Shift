@@ -1,0 +1,22 @@
+# Instance-level dependence on real photos: mask the queried object vs an area-matched control region (H1b).
+# Needs: thresholds.json of a pope_style DEV run of the SAME model (calibration needs both classes), data/coco with instance polygons.
+# Cost: ~100 images x 3 positives x (clean + target + control) x 2 fills ~ 1,800 probes (minutes).
+name: coco_masking_qwen3vl_dev
+task: coco_masking
+model:
+  from_file: configs/models/qwen3vl_4b_instruct_nf4.yaml
+dataset:
+  root: data/coco
+  split: val2017
+  split_seed: 0
+  our_split: dev
+  n_images: 100
+  seed: 0
+  min_area_frac: 0.005
+  max_area_frac: 0.4
+probe:
+  templates:
+    - "Is there {a_obj} in the image?"
+  thresholds_file: results/pope_style_qwen3vl_dev_20261026-122729/thresholds.json
+masking:
+  fills: [gray, blur]

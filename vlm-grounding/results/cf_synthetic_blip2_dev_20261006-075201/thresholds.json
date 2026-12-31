@@ -1,0 +1,9 @@
+{
+  "fit_on": "cf_synthetic_blip2_dev (dev)",
+  "git": "b76cf79ee4ebf85babfc70186b9e03eb95bb141e",
+  "thresholds": {
+    "0": 0.05859375,
+    "1": 0.01953125,
+    "2": 0.19921869039535522
+  }
+}

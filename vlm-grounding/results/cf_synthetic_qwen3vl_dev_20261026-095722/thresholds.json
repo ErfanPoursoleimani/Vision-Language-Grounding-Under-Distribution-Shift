@@ -1,0 +1,9 @@
+{
+  "fit_on": "cf_synthetic_qwen3vl_dev (dev)",
+  "git": "b75bf7444c35dfb7c0d5da730658efe38843764f",
+  "thresholds": {
+    "0": 1.25,
+    "1": 1.1250000596046448,
+    "2": -1.625
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "fit_on": "competence_synthetic_blip2_dev_large (dev)",
+  "git": "a5ecc90df62e4fa880ed30e3cb27844ebe214535",
+  "thresholds": {
+    "0": 0.17578125,
+    "1": -0.13671875,
+    "2": 0.23046875
+  }
+}

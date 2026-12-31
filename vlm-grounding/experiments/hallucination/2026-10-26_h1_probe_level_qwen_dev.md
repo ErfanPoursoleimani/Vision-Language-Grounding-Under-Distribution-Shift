@@ -59,3 +59,32 @@ Within-category AUROC (PMI = confidence by construction): 0.913 and 0.879 after 
 1. Finish the census (every one of the 85 candidates judged once): `python scripts/audit_failures.py sheet --run-dir results/<run> --coco-root data/coco --select all --exclude audit/audit_template.csv audit_strat/audit_template.csv --out audit_rest`; fill `verdict`; then `python scripts/analyze_h1.py --run-dir results/<run> --audit audit/audit_template.csv audit_strat/audit_template.csv audit_rest/audit_template.csv` (reports how many items were judged differently across files).
 2. Build the real-photo masking track for instance-level dependence (H1b).
 3. Pending runs: degradation ladder (prediction 2), `pope_perturbed_qwen3vl_dev`, manifest/`vision_quantized`, pinned revisions.
+
+---
+# Final update — census complete (all 85 candidate false positives judged once)
+
+| | |
+|---|---|
+| candidates judged | 85 of 85 (3 audit files) |
+| object visible (COCO label wrong) | 29 = **34.1%** |
+| not visible (hallucination) | 56 = 65.9% |
+| items judged differently across files | 0 (the number of items judged in more than one file was not reported by this version of the tool; it is now) |
+The stratified estimate (33%, 21–48%) matched the census (34%); the top-confidence audit (65%) was confirmed as biased. Precision of "yes" answers: 579/635 = **0.912** (naive 0.866). True hallucination rate among "yes" answers: 56/635 = 8.8%.
+
+## H1 on the fully audited mentions (579 grounded, 56 hallucinated)
+| score | AUROC (95% CI over images) |
+|---|---|
+| confidence | 0.920 (0.893–0.943) |
+| PMI (image info gain) | 0.941 (0.917–0.958) |
+| −prior (text-only log-odds alone) | 0.785 (0.704–0.852) |
+| **PMI − confidence** | **+0.0205 (0.0059–0.0350)** |
+| within-category AUROC (PMI = confidence by construction) | 0.882 (0.819–0.930) |
+Rules fixed in advance: F1 survives, F2 survives, **F3 survives (0.0205 ≥ 0.02, lower bound > 0)**. Over all 1,932 items the PMI gain is +0.002 (F3 not met in that secondary population; negatives answered "no" were not audited).
+
+## Correction of my previous message
+Last time I wrote that F3 was "marginally not met" and that H1 was "not supported as a better-than-confidence detector". Those statements rested on partially audited labels. With the complete census the pre-set rule **is** met, by the same margin by which it had been missed (0.0275 unaudited → 0.0192 → 0.0197 → 0.0205 as labels improved). The estimate sits at the threshold with a half-width of about 0.015, so the pass/fail verdict carries little information in either direction.
+
+## What can and cannot be said
+- Supported on this dev set, for this one model: among its "yes" answers, the image-information-gain score separates grounded from hallucinated answers slightly better than plain confidence (+0.02 AUROC), under all three pre-set rules.
+- Not supported: any statement about *instance-level* visual dependence. Within a category the score equals confidence, so the whole gain is a correction for the category's language prior (hallucinations concentrate in high-prior categories, partly by benchmark construction: popular/adversarial negatives).
+- Not yet done: second model family, test split (≥ 1,000 images), audit of the "no" side. The effect is small and its sign is not in doubt, but its size is imprecise.

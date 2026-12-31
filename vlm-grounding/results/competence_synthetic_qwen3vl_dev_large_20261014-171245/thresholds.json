@@ -1,0 +1,9 @@
+{
+  "fit_on": "competence_synthetic_qwen3vl_dev_large (dev)",
+  "git": "456fe31736c514e4043b5896cf07d9c8e9785edc",
+  "thresholds": {
+    "0": -0.24999994039535522,
+    "1": -0.125,
+    "2": -1.0
+  }
+}

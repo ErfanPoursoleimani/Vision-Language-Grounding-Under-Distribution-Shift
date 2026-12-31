@@ -1,0 +1,41 @@
+idx,image_id,category,fill,shape,lo_clean,lo_target,verdict
+1,22371,laptop,gray,bbox,24.75,2.0,no
+2,438862,bench,gray,bbox,4.75,1.5,no
+3,277689,cup,gray,bbox,5.0,3.25,no
+4,331817,bowl,gray,bbox,14.25,-0.5,no
+5,462371,tie,gray,bbox,9.0,1.75,no
+6,289741,boat,gray,bbox,1.38,-0.5,no
+7,520531,cat,gray,bbox,21.25,2.75,no
+8,506178,bed,gray,bbox,3.75,-0.75,no
+9,37740,keyboard,gray,bbox,12.75,1.75,no
+10,319935,potted plant,gray,bbox,5.63,-1.0,no
+11,160556,tv,gray,bbox,3.13,1.88,no
+12,136355,vase,gray,bbox,13.0,5.0,no
+13,223738,baseball bat,gray,bbox,16.5,7.5,no
+14,284764,spoon,gray,bbox,7.25,1.5,no
+15,289741,person,gray,bbox,16.75,2.5,no
+16,515077,dining table,gray,bbox,2.5,0.88,no
+17,334719,person,gray,bbox,20.25,-0.75,no
+18,524850,suitcase,gray,bbox,12.0,1.75,no
+19,358525,suitcase,gray,bbox,17.0,4.25,no
+20,297084,dining table,gray,bbox,5.5,-0.25,no
+21,163314,person,gray,bbox,18.75,1.5,no
+22,506178,remote,gray,bbox,6.75,3.0,no
+23,82812,suitcase,gray,bbox,13.25,-0.75,no
+24,492878,bottle,gray,bbox,1.75,-1.25,no
+25,163314,backpack,gray,bbox,7.5,2.0,no
+26,119641,person,gray,bbox,18.5,7.75,no
+27,515077,chair,gray,bbox,13.0,-0.25,no
+28,140583,sheep,gray,bbox,12.75,1.25,no
+29,453001,potted plant,gray,bbox,9.13,5.5,no
+30,304404,baseball bat,gray,bbox,9.25,3.5,no
+31,255483,book,gray,bbox,-0.5,2.5,no
+32,463522,person,gray,bbox,12.0,1.0,no
+33,319935,bed,gray,bbox,12.25,2.5,no
+34,416534,tv,gray,bbox,14.0,0.75,no
+35,475572,vase,gray,bbox,0.0,0.0,no
+36,482319,book,gray,bbox,7.75,2.25,no
+37,297084,cup,gray,bbox,7.0,-0.5,no
+38,60932,tie,gray,bbox,15.0,5.25,no
+39,416534,chair,gray,bbox,17.0,0.0,no
+40,367386,vase,gray,bbox,1.75,-0.75,no

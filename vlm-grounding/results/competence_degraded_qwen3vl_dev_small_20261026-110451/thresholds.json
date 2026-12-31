@@ -1,0 +1,7 @@
+{
+  "fit_on": "competence_degraded_qwen3vl_dev_small (dev, clean)",
+  "git": "b75bf7444c35dfb7c0d5da730658efe38843764f",
+  "thresholds": {
+    "0": -0.375
+  }
+}

@@ -27,9 +27,10 @@ def main() -> int:
         for path in a.audit:
             with open(path, newline="", encoding="utf-8") as f:
                 files.append(list(csv.DictReader(f)))
-        rows, conflicts = merge_audits(files)  # raises on unknown verdicts
+        rows, conflicts, n_overlap = merge_audits(files)  # raises on unknown verdicts
         summary = audit_summary(rows)
         summary["n_files"] = len(files)
+        summary["n_items_judged_in_more_than_one_file"] = n_overlap
         summary["n_items_judged_differently_in_two_files"] = len(conflicts)
         summary["conflicts"] = conflicts
         n_before = len(items)

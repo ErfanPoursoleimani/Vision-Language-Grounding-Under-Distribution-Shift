@@ -1,0 +1,76 @@
+{
+  "thresholds": {
+    "0": 0.23828125,
+    "1": 0.04296875,
+    "2": 0.30859375
+  },
+  "groups": {
+    "color_atoms": {
+      "n_units": 240,
+      "n_gold_yes": 139,
+      "AUROC": {
+        "est": 0.6718071087684307,
+        "lo": 0.6060783699059561,
+        "hi": 0.7384971383071611
+      },
+      "accuracy": 0.6611111111111112,
+      "yes_ratio": 0.7597222222222223,
+      "blind_AUROC": 0.5014246028919439,
+      "blind_accuracy": 0.42638888888888893
+    },
+    "shape_atoms": {
+      "n_units": 120,
+      "n_gold_yes": 89,
+      "AUROC": {
+        "est": 0.7462848858281986,
+        "lo": 0.671401066826706,
+        "hi": 0.8185283176593521
+      },
+      "accuracy": 0.5027777777777778,
+      "yes_ratio": 0.28888888888888886,
+      "blind_AUROC": 0.4275099673794853,
+      "blind_accuracy": 0.25833333333333336
+    },
+    "binding": {
+      "n_units": 259,
+      "n_gold_yes": 139,
+      "AUROC": {
+        "est": 0.505515587529976,
+        "lo": 0.4783869475913452,
+        "hi": 0.538279775889073
+      },
+      "accuracy": 0.4993564993564993,
+      "yes_ratio": 0.45302445302445293,
+      "blind_AUROC": 0.5137589928057554,
+      "blind_accuracy": 0.46332046332046334
+    },
+    "easy_existence": {
+      "n_units": 219,
+      "n_gold_yes": 139,
+      "AUROC": {
+        "est": 0.6586780575539568,
+        "lo": 0.597365609516176,
+        "hi": 0.7213079710144927
+      },
+      "accuracy": 0.5570776255707762,
+      "yes_ratio": 0.3866057838660578,
+      "blind_AUROC": 0.5011241007194245,
+      "blind_accuracy": 0.365296803652968
+    },
+    "relation": {
+      "n_units": 160,
+      "n_gold_yes": 80,
+      "AUROC": {
+        "est": 0.4890625,
+        "lo": 0.453576171875,
+        "hi": 0.5239921875
+      },
+      "accuracy": 0.5020833333333334,
+      "yes_ratio": 0.9979166666666668,
+      "blind_AUROC": 0.38671875,
+      "blind_accuracy": 0.4854166666666666
+    }
+  },
+  "relation_both_directions_yes_rate": 0.9958333333333333,
+  "threshold_mode": "fit on this dev split (optimistic; development only)"
+}

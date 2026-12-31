@@ -1,0 +1,104 @@
+{
+  "thresholds": {
+    "0": -1.6249960064888,
+    "1": -3.24999737739563,
+    "2": -1.874997079372406
+  },
+  "fills": {
+    "blur": {
+      "n_rows_clean_yes": 195,
+      "n_with_control": 184,
+      "n_items_clean_yes": 195,
+      "control_types": {
+        "instance": 67,
+        "rect": 117
+      },
+      "persistence_target": {
+        "est": 0.5846153846153846,
+        "lo": 0.5210303679621694,
+        "hi": 0.6485945295794724
+      },
+      "persistence_target_matched_subset": {
+        "est": 0.5760869565217391,
+        "lo": 0.5081501993797076,
+        "hi": 0.6335163233579478
+      },
+      "persistence_control": {
+        "est": 1.0,
+        "lo": 1.0,
+        "hi": 1.0
+      },
+      "CSS_local": {
+        "est": 0.42391304347826086,
+        "lo": 0.3664836766420521,
+        "hi": 0.49184980062029243
+      },
+      "shift_AUROC_target_vs_control": {
+        "est": 0.9492556710775047,
+        "lo": 0.9228080126721301,
+        "hi": 0.9751678123183202
+      },
+      "mean_shift_target": 13.366023385219085,
+      "mean_shift_control": 0.2472826833634273,
+      "prior_predicts_persistence_AUROC": {
+        "est": 0.5902100931340697,
+        "lo": 0.5118142459574861,
+        "hi": 0.6632113534199201
+      },
+      "confidence_predicts_persistence_AUROC": {
+        "est": 0.6106237816764133,
+        "lo": 0.5250441113478277,
+        "hi": 0.6871838368908681
+      }
+    },
+    "gray": {
+      "n_rows_clean_yes": 195,
+      "n_with_control": 184,
+      "n_items_clean_yes": 195,
+      "control_types": {
+        "instance": 67,
+        "rect": 117
+      },
+      "persistence_target": {
+        "est": 0.5538461538461539,
+        "lo": 0.4936510529225511,
+        "hi": 0.6180522715757474
+      },
+      "persistence_target_matched_subset": {
+        "est": 0.5380434782608695,
+        "lo": 0.46945046439628485,
+        "hi": 0.6011406442813535
+      },
+      "persistence_control": {
+        "est": 1.0,
+        "lo": 1.0,
+        "hi": 1.0
+      },
+      "CSS_local": {
+        "est": 0.46195652173913043,
+        "lo": 0.3988593557186465,
+        "hi": 0.5305495356037151
+      },
+      "shift_AUROC_target_vs_control": {
+        "est": 0.952711483931947,
+        "lo": 0.930932320568655,
+        "hi": 0.9757922205541497
+      },
+      "mean_shift_target": 13.782689742705761,
+      "mean_shift_control": 0.2744566190825856,
+      "prior_predicts_persistence_AUROC": {
+        "est": 0.5876436781609196,
+        "lo": 0.5131829973127735,
+        "hi": 0.6585071325826128
+      },
+      "confidence_predicts_persistence_AUROC": {
+        "est": 0.5972754363558961,
+        "lo": 0.5190555007951142,
+        "hi": 0.6775507959934897
+      }
+    }
+  },
+  "n_items_selected": 205,
+  "n_items_skipped_by_area": 95,
+  "threshold_source": "results/pope_style_qwen3vl_dev_20261026-122729/thresholds.json"
+}

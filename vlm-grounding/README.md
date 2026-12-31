@@ -12,14 +12,15 @@ Research project: how robustly do open vision-language models ground their text 
 | 3–4 Dataset loader + baseline evaluation | COCO loader, hashed dev/test split with test-access log, POPE-style probes, blind baseline, aggregation, CSV/JSON/plots/failure cases: written, tested on a synthetic fixture with the dummy model. **Not yet run on real COCO + BLIP-2** |
 | 5–6 Perturbation generator + counterfactual benchmark | **Synthetic track** written and tested (exact edits, matched controls, binding foils, independent pixel verification, AFR/SFR/CSS/CPA metrics, thresholds frozen dev→test). Verified with test models only; **not yet run on BLIP-2**. Real-photo track (COCO masks + inpainting): not started |
 | 10 Robustness | **Label-preserving degradations** (blur, noise, JPEG, contrast, pixelate; 5 severities) with thresholds frozen on clean data, AUROC drop with CIs, consistency: written and tested with the dummy model; **not yet run on a real model**. Crop/occlusion deliberately live in the counterfactual track (they can change the correct answer) |
-| 7–9, 11–12 | Not started (CHAIR-style caption task, layer-wise interventions, mitigation, ablations, paper) |
+| 5 (real photos) | **Masking track** (COCO polygons, area-matched controls, gray/blur/noise fills, persistence and CSS_local metrics): written and tested with the dummy model; not yet run on a real model |
+| 7–9, 11–12 | Mostly not started (CHAIR-style caption task, layer-wise interventions, mitigation, ablations, paper) |
 
 No results exist yet. Nothing in this repo reports model outputs.
 
 ## Quickstart
 ```bash
 pip install -r requirements.txt
-python -m pytest -q                                   # 81 tests
+python -m pytest -q                                   # 93 tests
 python scripts/run_evaluation.py --config configs/evaluation/example_dryrun.yaml --dry-run
 python scripts/env_report.py --out results/hardware/env.json   # what is using your VRAM / RAM / power limit
 python scripts/run_evaluation.py --config configs/evaluation/pope_style_blip2_dev.yaml   # needs data/coco, see docs/datasets.md
@@ -40,7 +41,10 @@ python -m src.utils.memory_budget --quantized-params-b 2.8 --unquantized-params-
 7. Robustness (label-preserving degradations; ~1 h for BLIP-2, run it for Qwen too): `python scripts/run_evaluation.py --config configs/evaluation/pope_perturbed_blip2_dev.yaml` (or `..._qwen3vl_dev.yaml`)
 8. Second model, in this order: `cf_synthetic_qwen3vl_dev.yaml` (counterfactual), `competence_degraded_qwen3vl_dev_small.yaml` (which capability breaks first under blur/noise/JPEG/contrast/pixelate on synthetic scenes), `pope_style_qwen3vl_dev.yaml` (COCO, same protocol as BLIP-2), `pope_perturbed_qwen3vl_dev.yaml`. Predictions are written down in `experiments/counterfactual/2026-10-25_competence_qwen3vl_dev.md` BEFORE these runs.
 9. Audit COCO false positives, then test H1: `python scripts/audit_failures.py sheet --run-dir results/<your actual pope_style run folder> --coco-root data/coco --n 45 --select stratified --out audit` (answer the question printed above each image in the `verdict` column: yes = object visible, no = not visible, ? = unclear; `--select top` is biased toward annotation gaps), `python scripts/audit_failures.py summarize --csv audit/audit_template.csv`, then `python scripts/analyze_h1.py --run-dir results/<run> --audit audit/audit_template.csv` (several audit files can be given; to finish a census of all candidates use `--select all --exclude <earlier audit CSVs>`).
-10. Test run only with frozen thresholds (`cf_synthetic_blip2_test.yaml`).
+10. Instance-level dependence on real photos (mask the queried object vs an area-matched control; plan and predictions in `experiments/counterfactual/coco_masking_plan.md`): `python scripts/run_evaluation.py --config configs/evaluation/coco_masking_qwen3vl_dev.yaml` (needs the `thresholds.json` of the same model's pope_style dev run; look at `examples/*.png` first).
+    Audit why a 'yes' survives masking: `python scripts/audit_masking.py sheet --run-dir results/<masking run> --coco-root data/coco`, answer the printed question for each masked image (yes = still visible, no = not visible, ? = unclear), `... summarize --csv audit_masking/audit_template.csv`. Optional second pass on the 'no' cases to split context vs absent: `sheet ... --subset-csv audit_masking/audit_template.csv --out audit_masking_pass2` with verdicts context / absent / unclear.
+    After the run: `python scripts/reaggregate_masking.py --run-dir results/<masking run>` (threshold sensitivity, breakdowns) and the `..._bbox.yaml` variant (no silhouette).
+11. Test run only with frozen thresholds (`cf_synthetic_blip2_test.yaml`).
 
 ## Pinning the model revision (do before any test run)
 `resolved_commit_hash` was null in the first run. The snapshot folder name is the commit hash:

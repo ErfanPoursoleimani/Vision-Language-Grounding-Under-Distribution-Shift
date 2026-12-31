@@ -1,0 +1,65 @@
+idx,image_id,category,fill,shape,lo_clean,lo_target,verdict
+1,304404,person,gray,bbox,21.0,15.5,yes
+2,297084,dining table,gray,bbox,5.5,-0.25,no
+3,292456,suitcase,gray,bbox,12.75,16.25,yes
+4,319935,potted plant,gray,bbox,5.63,-1.0,no
+5,334719,person,gray,bbox,20.25,-0.75,no
+6,524850,person,gray,bbox,19.75,13.75,yes
+7,289741,chair,gray,bbox,11.0,8.25,yes
+8,405195,donut,gray,bbox,18.5,18.0,yes
+9,163314,person,gray,bbox,18.75,1.5,no
+10,297084,cup,gray,bbox,7.0,-0.5,no
+11,524850,suitcase,gray,bbox,12.0,1.75,no
+12,59598,laptop,gray,bbox,21.0,1.5,yes
+13,82812,suitcase,gray,bbox,13.25,-0.75,no
+14,119641,person,gray,bbox,18.5,7.75,no
+15,416534,chair,gray,bbox,17.0,0.0,no
+16,438862,bench,gray,bbox,4.75,1.5,no
+17,163314,backpack,gray,bbox,7.5,2.0,no
+18,520832,umbrella,gray,bbox,12.5,6.75,yes
+19,8211,motorcycle,gray,bbox,8.63,11.75,yes
+20,515077,chair,gray,bbox,13.0,-0.25,no
+21,22371,laptop,gray,bbox,24.75,2.0,no
+22,419653,dining table,gray,bbox,6.0,0.0,yes
+23,416534,tv,gray,bbox,14.0,0.75,no
+24,223738,baseball bat,gray,bbox,16.5,7.5,no
+25,255483,book,gray,bbox,-0.5,2.5,no
+26,275198,chair,gray,bbox,6.75,7.5,yes
+27,462371,tie,gray,bbox,9.0,1.75,no
+28,284764,spoon,gray,bbox,7.25,1.5,no
+29,565391,car,gray,bbox,5.88,3.25,yes
+30,160556,tv,gray,bbox,3.13,1.88,no
+31,553664,book,gray,bbox,12.75,9.25,yes
+32,506178,remote,gray,bbox,6.75,3.0,no
+33,358525,suitcase,gray,bbox,17.0,4.25,no
+34,492878,toothbrush,gray,bbox,11.12,6.88,yes
+35,289741,person,gray,bbox,16.75,2.5,no
+36,60932,tie,gray,bbox,15.0,5.25,no
+37,419653,bowl,gray,bbox,9.63,0.25,yes
+38,492878,bottle,gray,bbox,1.75,-1.25,no
+39,140583,sheep,gray,bbox,12.75,1.25,no
+40,369370,dining table,gray,bbox,11.25,3.75,yes
+41,331817,bowl,gray,bbox,14.25,-0.5,no
+42,520531,book,gray,bbox,10.5,9.0,yes
+43,371552,bench,gray,bbox,3.38,4.13,yes
+44,84031,person,gray,bbox,19.0,10.0,yes
+45,453001,potted plant,gray,bbox,9.13,5.5,no
+46,277689,cup,gray,bbox,5.0,3.25,no
+47,136355,vase,gray,bbox,13.0,5.0,no
+48,520531,cat,gray,bbox,21.25,2.75,no
+49,203294,person,gray,bbox,15.75,1.25,yes
+50,367386,vase,gray,bbox,1.75,-0.75,no
+51,289741,boat,gray,bbox,1.38,-0.5,no
+52,304404,baseball bat,gray,bbox,9.25,3.5,no
+53,282037,person,gray,bbox,17.75,5.5,yes
+54,506178,bed,gray,bbox,3.75,-0.75,no
+55,482319,book,gray,bbox,7.75,2.25,no
+56,292456,person,gray,bbox,12.5,-1.0,yes
+57,315492,toilet,gray,bbox,12.75,17.25,yes
+58,319935,bed,gray,bbox,12.25,2.5,no
+59,255917,car,gray,bbox,20.0,12.5,yes
+60,37740,keyboard,gray,bbox,12.75,1.75,no
+61,293200,kite,gray,bbox,8.5,5.25,yes
+62,515077,dining table,gray,bbox,2.5,0.88,no
+63,463522,person,gray,bbox,12.0,1.0,no
+64,475572,vase,gray,bbox,0.0,0.0,no
